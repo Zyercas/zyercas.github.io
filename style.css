@@ -142,6 +142,7 @@ dd{max-width:34em}
 .try{display:inline-flex;align-items:center;gap:1.1rem;color:var(--cream);font-weight:700;flex-wrap:wrap;max-width:100%}
 .ledger .try svg{width:10.25rem;flex:none}
 .ledger svg{display:block;width:100%;max-width:27.6rem;height:auto;overflow:visible}
+.footnote{margin-top:1.1rem;color:#b9cdd0;font-size:1.05rem;line-height:1.5}
 /* Torn edges: each place hangs over the next one */
 :is(.peaks,.fort,.sea,.castle,.snow,.night){position:relative}
 :is(.peaks,.fort,.sea,.castle,.snow,.night)::before{content:"";position:absolute;z-index:2;inset:-1px 0 auto;height:clamp(12px,2.4vw,40px);background:var(--above);-webkit-mask:var(--torn) 0 0/100% 100%;mask:var(--torn) 0 0/100% 100%;pointer-events:none}
