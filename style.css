@@ -243,6 +243,7 @@ dd{max-width:34em}
 .snow{background:#f1f7f6;color:#17343a}
 .snow .scene{--h:520;--sky:clamp(10px,2vw,32px);background:#c2dcda}
 .snow .below{padding-top:1.5rem;padding-bottom:var(--gap)}
+.working{margin-top:.5rem;font:400 clamp(1.15rem,1.05rem + .5vw,1.45rem)/1.2 var(--display)}
 .limits{display:grid;margin-top:2.5rem}
 .limits>div{display:grid;gap:.25rem 4rem;padding:1.5rem 0;border-top:2px solid #c3dbd8}
 .limits dt{margin:0}
